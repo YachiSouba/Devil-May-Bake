@@ -1,0 +1,181 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,
+body {
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+}
+
+body {
+    background: black;
+}
+
+.screen {
+    position: absolute;
+
+    width: min(100vw, 160vh);
+    height: min(100vh, 62.5vw);
+
+    left: 50%;
+    top: 50%;
+
+    transform: translate(-50%, -50%);
+
+    overflow: hidden;
+}
+.background {
+    position: absolute;
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+
+    left: 0;
+    top: 0;
+
+    z-index: 1;
+}
+
+
+#nameBar {
+    position: absolute;
+
+    left: 300%;
+    top: 70%;
+
+    width: 30%;
+    height: auto;
+
+    z-index: 10;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,
+body {
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+}
+
+body {
+    background: black;
+}
+
+
+/* =========================
+   BAKERY BACKGROUND
+   ========================= */
+
+.background {
+    position: absolute;
+
+    width: 100vw;
+    height: 100vh;
+
+    left: 0;
+    top: 0;
+
+    object-fit: contain;
+
+    z-index: 1;
+}
+
+
+/* =========================
+   NAME BAR
+   ========================= */
+
+#nameBar {
+    position: absolute;
+
+    left: 50%;
+    top: 15%;
+
+    transform: translateX(-50%);
+
+    width: 30%;
+    height: auto;
+
+    z-index: 5;
+}
+
+
+/* =========================
+   CUSTOMER
+   ========================= */
+
+#customer {
+    position: absolute;
+
+    left: 50%;
+    top: 20%;
+
+    transform: translateX(-50%);
+
+    z-index: 6;
+
+    text-align: center;
+}
+
+#customerImage {
+    width: 300px;
+    height: auto;
+
+    display: block;
+}
+
+
+/* =========================
+   CUSTOMER NAME
+   ========================= */
+
+#customerName {
+    position: absolute;
+
+    left: 50%;
+    top: 5%;
+
+    transform: translateX(-50%);
+
+    z-index: 10;
+
+    font-size: 28px;
+    font-weight: bold;
+
+    white-space: nowrap;
+}
+
+
+/* =========================
+   ORDERS
+   ========================= */
+
+#orders {
+    position: absolute;
+
+    left: 50%;
+    top: 120%;
+
+    transform: translateX(-50%);
+
+    z-index: 10;
+
+    font-size: 22px;
+
+    line-height: 1.5;
+
+    text-align: center;
+
+    white-space: nowrap;
+}
